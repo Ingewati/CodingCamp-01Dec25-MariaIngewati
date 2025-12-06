@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Company Profile - Mini Project</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="brand">
+        <div class="logo">MI</div>
+        <div>
+          <div style="font-weight:700">My Website</div>
+          <div style="font-size:12px;color:var(--muted)">www.mywebsite.com</div>
+        </div>
+      </div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="profile.html">Our Profile</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="contact.html">Message Us</a>
+      </nav>
+    </header>
+
+    <section class="hero" id="home">
+      <h1 id="greeting">Hi, Welcome To Website</h1>
+      <p class="lead">Ini adalah website latihan pembuatan profile perusahaan</p>
+      <div class="banner">1368x270 (Banner Placeholder)</div>
+    </section>
+
+    <section class="hq" id="profile">
+      <h3>About The Company</h3>
+      <p class="muted">Perusahaan kami bergerak di bidang solusi digital dan pengembangan produk web & mobile.</p>
+
+      <h3 style="margin-top:18px">Vision & Mission</h3>
+      <div class="vm">
+        <div>
+          <h4>Vision</h4>
+          <p>Membangun solusi digital yang menyederhanakan kehidupan pengguna.</p>
+        </div>
+        <div>
+          <h4>Mission</h4>
+          <ul>
+            <li>Menghadirkan produk berkualitas.</li>
+            <li>Memberdayakan tim yang kolaboratif.</li>
+            <li>Menjaga kepuasan pelanggan.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 style="margin-top:18px">Our Headquarter</h3>
+      <div class="hq-list">
+        <div class="hq-item">
+          <div class="hq-circle"></div>
+          <div class="hq-label">Jakarta</div>
+        </div>
+        <div class="hq-item">
+          <div class="hq-circle"></div>
+          <div class="hq-label">Bandung</div>
+        </div>
+        <div class="hq-item">
+          <div class="hq-circle"></div>
+          <div class="hq-label">Surabaya</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="portfolio" id="portfolio">
+      <h3>Portfolio</h3>
+      <p class="muted">Contoh project dan case studies singkat.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <div style="width:220px;border:1px solid #eee;padding:12px;background:#fff">Project A</div>
+        <div style="width:220px;border:1px solid #eee;padding:12px;background:#fff">Project B</div>
+        <div style="width:220px;border:1px solid #eee;padding:12px;background:#fff">Project C</div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="form-wrap">
+        <h4 style="margin-top:0">Message Us</h4>
+        <form id="contactForm">
+          <div class="row">
+            <label for="name">Nama</label>
+            <input id="name" name="name" type="text" placeholder="Nama lengkap" />
+            <div id="err-name" class="error" aria-live="polite"></div>
+          </div>
+
+          <div class="row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="email@contoh.com" />
+            <div id="err-email" class="error"></div>
+          </div>
+
+          <div class="row">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" placeholder="081234567890" />
+            <div id="err-phone" class="error"></div>
+          </div>
+
+          <div class="row">
+            <label for="message">Pesan</label>
+            <textarea id="message" name="message" placeholder="Tulis pesan Anda..."></textarea>
+            <div id="err-message" class="error"></div>
+          </div>
+
+          <div class="row">
+            <button type="submit" class="btn">Submit</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="panel" id="summary">
+        <div class="muted">Current time: <span id="timeNow">-</span></div>
+        <hr />
+        <div><strong>Nama:</strong> <span id="s-name">-</span></div>
+        <div><strong>Email:</strong> <span id="s-email">-</span></div>
+        <div><strong>Phone:</strong> <span id="s-phone">-</span></div>
+        <div style="margin-top:8px"><strong>Pesan:</strong>
+          <div id="s-message" style="white-space:pre-wrap;margin-top:6px;color:#333">-</div>
+        </div>
+      </div>
+    </section>
+
+    <footer>Created by You - Mini Project</footer>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
